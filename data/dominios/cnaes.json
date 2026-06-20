@@ -1,0 +1,74 @@
+[
+  {
+    "codigo": "3314710",
+    "descricao": "MANUTENCAO E REPARACAO DE MAQUINAS E EQUIPAMENTOS PARA USO GERAL"
+  },
+  {
+    "codigo": "4321500",
+    "descricao": "INSTALACAO E MANUTENCAO ELETRICA"
+  },
+  {
+    "codigo": "4322301",
+    "descricao": "INSTALACOES HIDRAULICAS, SANITARIAS E DE GAS"
+  },
+  {
+    "codigo": "4330404",
+    "descricao": "SERVICOS DE PINTURA DE EDIFICIOS EM GERAL"
+  },
+  {
+    "codigo": "4399103",
+    "descricao": "OBRAS DE ALVENARIA"
+  },
+  {
+    "codigo": "4930201",
+    "descricao": "TRANSPORTE RODOVIARIO DE CARGA MUNICIPAL"
+  },
+  {
+    "codigo": "4930202",
+    "descricao": "TRANSPORTE RODOVIARIO DE CARGA INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL"
+  },
+  {
+    "codigo": "6201501",
+    "descricao": "DESENVOLVIMENTO DE PROGRAMAS DE COMPUTADOR SOB ENCOMENDA"
+  },
+  {
+    "codigo": "6204000",
+    "descricao": "CONSULTORIA EM TECNOLOGIA DA INFORMACAO"
+  },
+  {
+    "codigo": "6311900",
+    "descricao": "TRATAMENTO DE DADOS, PROVEDORES DE SERVICOS DE APLICACAO E HOSPEDAGEM NA INTERNET"
+  },
+  {
+    "codigo": "7020400",
+    "descricao": "ATIVIDADES DE CONSULTORIA EM GESTAO EMPRESARIAL"
+  },
+  {
+    "codigo": "8011101",
+    "descricao": "ATIVIDADES DE VIGILANCIA E SEGURANCA PRIVADA"
+  },
+  {
+    "codigo": "8020001",
+    "descricao": "ATIVIDADES DE MONITORAMENTO DE SISTEMAS DE SEGURANCA ELETRONICO"
+  },
+  {
+    "codigo": "8111700",
+    "descricao": "SERVICOS COMBINADOS PARA APOIO A EDIFICIOS, EXCETO CONDOMINIOS PREDIAIS"
+  },
+  {
+    "codigo": "8121400",
+    "descricao": "LIMPEZA EM PREDIOS E EM DOMICILIOS"
+  },
+  {
+    "codigo": "8129000",
+    "descricao": "ATIVIDADES DE LIMPEZA NAO ESPECIFICADAS ANTERIORMENTE"
+  },
+  {
+    "codigo": "8130300",
+    "descricao": "ATIVIDADES PAISAGISTICAS"
+  },
+  {
+    "codigo": "8211300",
+    "descricao": "SERVICOS COMBINADOS DE ESCRITORIO E APOIO ADMINISTRATIVO"
+  }
+]

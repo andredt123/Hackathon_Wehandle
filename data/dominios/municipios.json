@@ -1,0 +1,30 @@
+[
+  {
+    "codigo": "4123",
+    "descricao": "BELO HORIZONTE"
+  },
+  {
+    "codigo": "6001",
+    "descricao": "RIO DE JANEIRO"
+  },
+  {
+    "codigo": "6291",
+    "descricao": "CAMPINAS"
+  },
+  {
+    "codigo": "7107",
+    "descricao": "SAO PAULO"
+  },
+  {
+    "codigo": "7535",
+    "descricao": "CURITIBA"
+  },
+  {
+    "codigo": "8801",
+    "descricao": "PORTO ALEGRE"
+  },
+  {
+    "codigo": "9701",
+    "descricao": "BRASILIA"
+  }
+]

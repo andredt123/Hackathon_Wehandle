@@ -1,0 +1,26 @@
+[
+  {
+    "codigo": "2038",
+    "descricao": "SOCIEDADE ANONIMA FECHADA"
+  },
+  {
+    "codigo": "2046",
+    "descricao": "SOCIEDADE ANONIMA ABERTA"
+  },
+  {
+    "codigo": "2062",
+    "descricao": "SOCIEDADE EMPRESARIA LIMITADA"
+  },
+  {
+    "codigo": "2135",
+    "descricao": "EMPRESARIO INDIVIDUAL"
+  },
+  {
+    "codigo": "2305",
+    "descricao": "EMPRESA INDIVIDUAL DE RESPONSABILIDADE LIMITADA"
+  },
+  {
+    "codigo": "2143",
+    "descricao": "COOPERATIVA"
+  }
+]

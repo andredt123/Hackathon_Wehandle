@@ -1,0 +1,2354 @@
+[
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010001",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "180000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010002",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "260000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010003",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 2,
+      "capital_social": "950000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010004",
+    "score_geral": 88,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 55,
+        "peso": 0.25,
+        "contribuicao": 13.8
+      },
+      "capacidade_operacional": {
+        "score": 93,
+        "peso": 0.1,
+        "contribuicao": 9.3
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CEIS",
+        "impacto": -11.2
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Empresa de porte Demais sem filial ativa no mock",
+        "impacto": -0.7
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "420000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010005",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "120000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010006",
+    "score_geral": 96,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "90000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010007",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 3,
+      "capital_social": "680000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010008",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "520000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010009",
+    "score_geral": 96,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "70000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010010",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "150000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010011",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "320000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010012",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "110000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010013",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "240000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010014",
+    "score_geral": 87,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 50,
+        "peso": 0.25,
+        "contribuicao": 12.5
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CNEP",
+        "impacto": -12.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 0,
+      "capital_social": "160000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010015",
+    "score_geral": 98,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "80000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010016",
+    "score_geral": 96,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "65000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010017",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "140000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010018",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "105000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010019",
+    "score_geral": 93,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 92,
+        "peso": 0.3,
+        "contribuicao": 27.6
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Inicio de atividade com menos de 3 anos",
+        "impacto": -2.4
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "58000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-05",
+    "cnpj_basico": "20010020",
+    "score_geral": 90,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 65,
+        "peso": 0.25,
+        "contribuicao": 16.2
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CEPIM",
+        "impacto": -8.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "210000,00"
+    },
+    "delta_maio_junho": null
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010001",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "180000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010002",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "260000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010003",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 2,
+      "capital_social": "950000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010004",
+    "score_geral": 88,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 55,
+        "peso": 0.25,
+        "contribuicao": 13.8
+      },
+      "capacidade_operacional": {
+        "score": 93,
+        "peso": 0.1,
+        "contribuicao": 9.3
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CEIS",
+        "impacto": -11.2
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Empresa de porte Demais sem filial ativa no mock",
+        "impacto": -0.7
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "420000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010005",
+    "score_geral": 95,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 77,
+        "peso": 0.2,
+        "contribuicao": 15.4
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Socio com entrada ha menos de 1 ano",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Entrada de 1 socio(s) desde maio/2026",
+        "impacto": -1.6
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 0,
+      "capital_social": "120000,00"
+    },
+    "delta_maio_junho": -4
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010006",
+    "score_geral": 96,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "90000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010007",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 3,
+      "capital_social": "680000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010008",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "05",
+      "porte_empresa_descricao": "Demais",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "520000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010009",
+    "score_geral": 82,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 55,
+        "peso": 0.3,
+        "contribuicao": 16.5
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Situacao cadastral Suspensa",
+        "impacto": -13.5
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "03",
+      "situacao_cadastral_descricao": "Suspensa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "70000,00"
+    },
+    "delta_maio_junho": -14
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010010",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "150000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010011",
+    "score_geral": 100,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 100,
+        "peso": 0.1,
+        "contribuicao": 10.0
+      }
+    },
+    "penalidades": [],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 1,
+      "capital_social": "320000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010012",
+    "score_geral": 92,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 65,
+        "peso": 0.2,
+        "contribuicao": 13.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Saida de 1 socio(s) desde maio/2026",
+        "impacto": -4.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "110000,00"
+    },
+    "delta_maio_junho": -7
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010013",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "240000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010014",
+    "score_geral": 87,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 50,
+        "peso": 0.25,
+        "contribuicao": 12.5
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CNEP",
+        "impacto": -12.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 3,
+      "numero_filiais_ativas": 0,
+      "capital_social": "160000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010015",
+    "score_geral": 98,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "80000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010016",
+    "score_geral": 90,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 63,
+        "peso": 0.15,
+        "contribuicao": 9.4
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "ME/EPP sem opcao pelo Simples",
+        "impacto": -1.8
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Exclusao recente do Simples",
+        "impacto": -3.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "65000,00"
+    },
+    "delta_maio_junho": -6
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010017",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "140000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010018",
+    "score_geral": 99,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 100,
+        "peso": 0.3,
+        "contribuicao": 30.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "105000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010019",
+    "score_geral": 93,
+    "faixa_risco": "baixo",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 92,
+        "peso": 0.3,
+        "contribuicao": 27.6
+      },
+      "quadro_societario": {
+        "score": 85,
+        "peso": 0.2,
+        "contribuicao": 17.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 100,
+        "peso": 0.25,
+        "contribuicao": 25.0
+      },
+      "capacidade_operacional": {
+        "score": 85,
+        "peso": 0.1,
+        "contribuicao": 8.5
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Inicio de atividade com menos de 3 anos",
+        "impacto": -2.4
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario com apenas 1 socio",
+        "impacto": -3.0
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 100 mil",
+        "impacto": -1.5
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "02",
+      "situacao_cadastral_descricao": "Ativa",
+      "porte_empresa": "01",
+      "porte_empresa_descricao": "ME",
+      "numero_socios": 1,
+      "numero_filiais_ativas": 0,
+      "capital_social": "58000,00"
+    },
+    "delta_maio_junho": 0
+  },
+  {
+    "mes": "2026-06",
+    "cnpj_basico": "20010020",
+    "score_geral": 69,
+    "faixa_risco": "medio",
+    "pesos": {
+      "situacao_cadastral": 0.3,
+      "quadro_societario": 0.2,
+      "fiscal": 0.15,
+      "juridico": 0.25,
+      "capacidade_operacional": 0.1
+    },
+    "eixos": {
+      "situacao_cadastral": {
+        "score": 30,
+        "peso": 0.3,
+        "contribuicao": 9.0
+      },
+      "quadro_societario": {
+        "score": 100,
+        "peso": 0.2,
+        "contribuicao": 20.0
+      },
+      "fiscal": {
+        "score": 100,
+        "peso": 0.15,
+        "contribuicao": 15.0
+      },
+      "juridico": {
+        "score": 65,
+        "peso": 0.25,
+        "contribuicao": 16.2
+      },
+      "capacidade_operacional": {
+        "score": 92,
+        "peso": 0.1,
+        "contribuicao": 9.2
+      }
+    },
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Situacao cadastral Inapta",
+        "impacto": -21.0
+      },
+      {
+        "eixo": "juridico",
+        "motivo": "Presenca em CEPIM",
+        "impacto": -8.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 300 mil",
+        "impacto": -0.8
+      }
+    ],
+    "contexto": {
+      "situacao_cadastral": "04",
+      "situacao_cadastral_descricao": "Inapta",
+      "porte_empresa": "03",
+      "porte_empresa_descricao": "EPP",
+      "numero_socios": 2,
+      "numero_filiais_ativas": 0,
+      "capital_social": "210000,00"
+    },
+    "delta_maio_junho": -21
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "codigo": "00",
+    "descricao": "SEM MOTIVO"
+  },
+  {
+    "codigo": "01",
+    "descricao": "EXTINCAO POR ENCERRAMENTO LIQUIDACAO VOLUNTARIA"
+  },
+  {
+    "codigo": "54",
+    "descricao": "IRREGULARIDADE CADASTRAL"
+  },
+  {
+    "codigo": "63",
+    "descricao": "OMISSAO DE DECLARACOES"
+  }
+]

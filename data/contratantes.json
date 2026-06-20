@@ -1,0 +1,83 @@
+[
+  {
+    "cnpj_basico": "30020001",
+    "razao_social": "INDUSTRIA HORIZONTE SA",
+    "natureza_juridica": "2038",
+    "qualificacao_responsavel": "16",
+    "capital_social": "24000000,00",
+    "porte_empresa": "05",
+    "ente_federativo_responsavel": "",
+    "setor": "Industria",
+    "fornecedores_contratados": [
+      "20010003",
+      "20010007",
+      "20010017",
+      "20010018"
+    ]
+  },
+  {
+    "cnpj_basico": "30020002",
+    "razao_social": "REDE AURORA VAREJO LTDA",
+    "natureza_juridica": "2062",
+    "qualificacao_responsavel": "10",
+    "capital_social": "18000000,00",
+    "porte_empresa": "05",
+    "ente_federativo_responsavel": "",
+    "setor": "Varejo",
+    "fornecedores_contratados": [
+      "20010001",
+      "20010008",
+      "20010010",
+      "20010015"
+    ]
+  },
+  {
+    "cnpj_basico": "30020003",
+    "razao_social": "HOSPITAL NOVO CUIDADO SA",
+    "natureza_juridica": "2038",
+    "qualificacao_responsavel": "16",
+    "capital_social": "32000000,00",
+    "porte_empresa": "05",
+    "ente_federativo_responsavel": "",
+    "setor": "Saude",
+    "fornecedores_contratados": [
+      "20010002",
+      "20010006",
+      "20010011",
+      "20010016"
+    ]
+  },
+  {
+    "cnpj_basico": "30020004",
+    "razao_social": "LOGISTICA ATLANTICA LTDA",
+    "natureza_juridica": "2062",
+    "qualificacao_responsavel": "49",
+    "capital_social": "12500000,00",
+    "porte_empresa": "05",
+    "ente_federativo_responsavel": "",
+    "setor": "Logistica",
+    "fornecedores_contratados": [
+      "20010004",
+      "20010008",
+      "20010009",
+      "20010014"
+    ]
+  },
+  {
+    "cnpj_basico": "30020005",
+    "razao_social": "CENTRO CORPORATIVO AXIS LTDA",
+    "natureza_juridica": "2062",
+    "qualificacao_responsavel": "49",
+    "capital_social": "9000000,00",
+    "porte_empresa": "05",
+    "ente_federativo_responsavel": "",
+    "setor": "Servicos corporativos",
+    "fornecedores_contratados": [
+      "20010005",
+      "20010007",
+      "20010012",
+      "20010013",
+      "20010020"
+    ]
+  }
+]

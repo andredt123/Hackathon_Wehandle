@@ -1,0 +1,30 @@
+[
+  {
+    "codigo": "00",
+    "descricao": "NAO INFORMADO"
+  },
+  {
+    "codigo": "05",
+    "descricao": "ADMINISTRADOR"
+  },
+  {
+    "codigo": "10",
+    "descricao": "DIRETOR"
+  },
+  {
+    "codigo": "16",
+    "descricao": "PRESIDENTE"
+  },
+  {
+    "codigo": "22",
+    "descricao": "SOCIO"
+  },
+  {
+    "codigo": "49",
+    "descricao": "SOCIO-ADMINISTRADOR"
+  },
+  {
+    "codigo": "65",
+    "descricao": "TITULAR PESSOA FISICA RESIDENTE OU DOMICILIADO NO BRASIL"
+  }
+]

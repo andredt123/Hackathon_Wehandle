@@ -1,0 +1,302 @@
+[
+  {
+    "cnpj_basico": "20010001",
+    "numero_contratantes_ecossistema": {
+      "valor": 10,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 78,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 83,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010002",
+    "numero_contratantes_ecossistema": {
+      "valor": 9,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 85,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 76,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010003",
+    "numero_contratantes_ecossistema": {
+      "valor": 14,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 96,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 86,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010004",
+    "numero_contratantes_ecossistema": {
+      "valor": 8,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 76,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 62,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010005",
+    "numero_contratantes_ecossistema": {
+      "valor": 5,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 71,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 73,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010006",
+    "numero_contratantes_ecossistema": {
+      "valor": 6,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 65,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 72,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010007",
+    "numero_contratantes_ecossistema": {
+      "valor": 14,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 89,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 87,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010008",
+    "numero_contratantes_ecossistema": {
+      "valor": 12,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 93,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 79,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010009",
+    "numero_contratantes_ecossistema": {
+      "valor": 1,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 74,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 52,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010010",
+    "numero_contratantes_ecossistema": {
+      "valor": 5,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 74,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 79,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010011",
+    "numero_contratantes_ecossistema": {
+      "valor": 10,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 82,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 78,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010012",
+    "numero_contratantes_ecossistema": {
+      "valor": 6,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 68,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 68,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010013",
+    "numero_contratantes_ecossistema": {
+      "valor": 7,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 87,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 77,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010014",
+    "numero_contratantes_ecossistema": {
+      "valor": 3,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 66,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 65,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010015",
+    "numero_contratantes_ecossistema": {
+      "valor": 4,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 73,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 66,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010016",
+    "numero_contratantes_ecossistema": {
+      "valor": 4,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 59,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 54,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010017",
+    "numero_contratantes_ecossistema": {
+      "valor": 5,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 81,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 89,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010018",
+    "numero_contratantes_ecossistema": {
+      "valor": 6,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 71,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 72,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010019",
+    "numero_contratantes_ecossistema": {
+      "valor": 1,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 70,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 71,
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010020",
+    "numero_contratantes_ecossistema": {
+      "valor": 4,
+      "origem": "MOCK"
+    },
+    "indice_aderencia": {
+      "valor": 68,
+      "origem": "MOCK"
+    },
+    "indice_conformidade": {
+      "valor": 34,
+      "origem": "MOCK"
+    }
+  }
+]

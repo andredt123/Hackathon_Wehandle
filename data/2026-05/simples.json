@@ -1,0 +1,182 @@
+[
+  {
+    "cnpj_basico": "20010001",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20190101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010002",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20170101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010003",
+    "opcao_pelo_simples": "N",
+    "data_opcao_simples": "00000000",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010004",
+    "opcao_pelo_simples": "N",
+    "data_opcao_simples": "00000000",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010005",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20200101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010006",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20210101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010007",
+    "opcao_pelo_simples": "N",
+    "data_opcao_simples": "00000000",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010008",
+    "opcao_pelo_simples": "N",
+    "data_opcao_simples": "00000000",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010009",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20220101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010010",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20200101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010011",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20180101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010012",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20210101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010013",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20160101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010014",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20190101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010015",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20220101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010016",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20240101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010017",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20180101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010018",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20200101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010019",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20240101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  },
+  {
+    "cnpj_basico": "20010020",
+    "opcao_pelo_simples": "S",
+    "data_opcao_simples": "20170101",
+    "data_exclusao_simples": "00000000",
+    "opcao_pelo_mei": "N",
+    "data_opcao_mei": "00000000",
+    "data_exclusao_mei": "00000000"
+  }
+]

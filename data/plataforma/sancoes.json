@@ -1,0 +1,422 @@
+[
+  {
+    "cnpj_basico": "20010001",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010002",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010003",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010004",
+    "ceis": {
+      "presente": true,
+      "detalhe": "CEIS-MOCK-2025-004",
+      "data_referencia": "20251215",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010005",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010006",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010007",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010008",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010009",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010010",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010011",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010012",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010013",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010014",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": true,
+      "detalhe": "CNEP-MOCK-2024-014",
+      "data_referencia": "20241104",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010015",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010016",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010017",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010018",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010019",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    }
+  },
+  {
+    "cnpj_basico": "20010020",
+    "ceis": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cnep": {
+      "presente": false,
+      "detalhe": null,
+      "data_referencia": "00000000",
+      "origem": "MOCK"
+    },
+    "cepim": {
+      "presente": true,
+      "detalhe": "CEPIM-MOCK-2026-020",
+      "data_referencia": "20260322",
+      "origem": "MOCK"
+    }
+  }
+]
