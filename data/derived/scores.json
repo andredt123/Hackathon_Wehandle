@@ -2,7 +2,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010001",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -13,19 +13,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -33,16 +33,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -59,7 +79,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010002",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -70,19 +90,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -90,16 +110,41 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 84,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.4
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -116,7 +161,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010003",
-    "score_geral": 100,
+    "score_geral": 98,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -127,9 +172,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 100,
@@ -137,9 +182,9 @@
         "contribuicao": 20.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -147,12 +192,28 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -167,7 +228,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010004",
-    "score_geral": 88,
+    "score_geral": 85,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -178,19 +239,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 55,
@@ -198,12 +259,27 @@
         "contribuicao": 13.8
       },
       "capacidade_operacional": {
-        "score": 93,
+        "score": 89,
         "peso": 0.1,
-        "contribuicao": 9.3
+        "contribuicao": 8.9
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
       {
         "eixo": "juridico",
         "motivo": "Presenca em CEIS",
@@ -211,8 +287,13 @@
       },
       {
         "eixo": "capacidade_operacional",
-        "motivo": "Empresa de porte Demais sem filial ativa no mock",
+        "motivo": "Empresa de porte Demais sem filial ativa no snapshot",
         "impacto": -0.7
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -229,7 +310,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010005",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -240,19 +321,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -260,16 +341,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -286,7 +387,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010006",
-    "score_geral": 96,
+    "score_geral": 93,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -297,9 +398,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 85,
@@ -307,9 +408,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -317,21 +418,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
       {
         "eixo": "quadro_societario",
         "motivo": "Quadro societario com apenas 1 socio",
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -348,7 +464,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010007",
-    "score_geral": 100,
+    "score_geral": 98,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -359,9 +475,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 100,
@@ -369,9 +485,9 @@
         "contribuicao": 20.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -379,12 +495,28 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -399,7 +531,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010008",
-    "score_geral": 100,
+    "score_geral": 97,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -410,19 +542,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -430,12 +562,33 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -450,7 +603,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010009",
-    "score_geral": 96,
+    "score_geral": 93,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -461,9 +614,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 85,
@@ -471,9 +624,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -481,21 +634,41 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 77,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 7.7
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
       {
         "eixo": "quadro_societario",
         "motivo": "Quadro societario com apenas 1 socio",
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -512,7 +685,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010010",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -523,19 +696,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -543,16 +716,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -569,7 +762,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010011",
-    "score_geral": 100,
+    "score_geral": 97,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -580,19 +773,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -605,7 +798,23 @@
         "contribuicao": 10.0
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -620,7 +829,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010012",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -631,19 +840,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -651,16 +860,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -677,7 +906,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010013",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -688,19 +917,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -708,16 +937,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -734,7 +983,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010014",
-    "score_geral": 87,
+    "score_geral": 83,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -745,19 +994,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 94,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 18.8
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 50,
@@ -765,12 +1014,27 @@
         "contribuicao": 12.5
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Participacao societaria estrangeira exige diligencia adicional",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
       {
         "eixo": "juridico",
         "motivo": "Presenca em CNEP",
@@ -780,6 +1044,11 @@
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -796,7 +1065,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010015",
-    "score_geral": 98,
+    "score_geral": 95,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -807,19 +1076,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -827,16 +1096,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -853,7 +1142,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010016",
-    "score_geral": 96,
+    "score_geral": 94,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -874,9 +1163,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -884,9 +1173,9 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 77,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 7.7
       }
     },
     "penalidades": [
@@ -896,9 +1185,24 @@
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -915,7 +1219,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010017",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -926,19 +1230,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -946,16 +1250,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -972,7 +1296,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010018",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -983,19 +1307,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1003,16 +1327,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1029,7 +1373,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010019",
-    "score_geral": 93,
+    "score_geral": 92,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1050,9 +1394,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1060,9 +1404,9 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
@@ -1077,9 +1421,19 @@
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1096,7 +1450,7 @@
   {
     "mes": "2026-05",
     "cnpj_basico": "20010020",
-    "score_geral": 90,
+    "score_geral": 87,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1107,19 +1461,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 65,
@@ -1127,12 +1481,27 @@
         "contribuicao": 16.2
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
       {
         "eixo": "juridico",
         "motivo": "Presenca em CEPIM",
@@ -1142,6 +1511,11 @@
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1158,7 +1532,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010001",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1169,19 +1543,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1189,16 +1563,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1215,7 +1609,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010002",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1226,19 +1620,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1246,16 +1640,41 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 84,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.4
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1272,7 +1691,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010003",
-    "score_geral": 100,
+    "score_geral": 98,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1283,9 +1702,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 100,
@@ -1293,9 +1712,9 @@
         "contribuicao": 20.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -1303,12 +1722,28 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -1323,7 +1758,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010004",
-    "score_geral": 88,
+    "score_geral": 85,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1334,19 +1769,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 55,
@@ -1354,12 +1789,27 @@
         "contribuicao": 13.8
       },
       "capacidade_operacional": {
-        "score": 93,
+        "score": 89,
         "peso": 0.1,
-        "contribuicao": 9.3
+        "contribuicao": 8.9
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
       {
         "eixo": "juridico",
         "motivo": "Presenca em CEIS",
@@ -1367,8 +1817,13 @@
       },
       {
         "eixo": "capacidade_operacional",
-        "motivo": "Empresa de porte Demais sem filial ativa no mock",
+        "motivo": "Empresa de porte Demais sem filial ativa no snapshot",
         "impacto": -0.7
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1385,7 +1840,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010005",
-    "score_geral": 95,
+    "score_geral": 92,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1396,9 +1851,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 77,
@@ -1406,9 +1861,9 @@
         "contribuicao": 15.4
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1416,12 +1871,17 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
       {
         "eixo": "quadro_societario",
         "motivo": "Socio com entrada ha menos de 1 ano",
@@ -1433,9 +1893,19 @@
         "impacto": -1.6
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1452,7 +1922,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010006",
-    "score_geral": 96,
+    "score_geral": 93,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1463,9 +1933,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 85,
@@ -1473,9 +1943,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1483,21 +1953,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
       {
         "eixo": "quadro_societario",
         "motivo": "Quadro societario com apenas 1 socio",
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1514,7 +1999,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010007",
-    "score_geral": 100,
+    "score_geral": 98,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1525,9 +2010,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 100,
@@ -1535,9 +2020,9 @@
         "contribuicao": 20.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -1545,12 +2030,28 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -1565,7 +2066,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010008",
-    "score_geral": 100,
+    "score_geral": 97,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1576,19 +2077,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 97,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.5
       },
       "juridico": {
         "score": 100,
@@ -1596,12 +2097,33 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 100,
+        "score": 96,
         "peso": 0.1,
-        "contribuicao": 10.0
+        "contribuicao": 9.6
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime normal demanda documentacao fiscal ampliada",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -1616,7 +2138,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010009",
-    "score_geral": 82,
+    "score_geral": 81,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1637,9 +2159,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1647,9 +2169,9 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 77,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 7.7
       }
     },
     "penalidades": [
@@ -1664,9 +2186,24 @@
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1678,12 +2215,12 @@
       "numero_filiais_ativas": 0,
       "capital_social": "70000,00"
     },
-    "delta_maio_junho": -14
+    "delta_maio_junho": -12
   },
   {
     "mes": "2026-06",
     "cnpj_basico": "20010010",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1694,19 +2231,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1714,16 +2251,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1740,7 +2297,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010011",
-    "score_geral": 100,
+    "score_geral": 97,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1751,19 +2308,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1776,7 +2333,23 @@
         "contribuicao": 10.0
       }
     },
-    "penalidades": [],
+    "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      }
+    ],
     "contexto": {
       "situacao_cadastral": "02",
       "situacao_cadastral_descricao": "Ativa",
@@ -1791,7 +2364,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010012",
-    "score_geral": 92,
+    "score_geral": 90,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1802,9 +2375,9 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
         "score": 65,
@@ -1812,9 +2385,9 @@
         "contribuicao": 13.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1822,12 +2395,17 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
       {
         "eixo": "quadro_societario",
         "motivo": "Quadro societario com apenas 1 socio",
@@ -1839,9 +2417,19 @@
         "impacto": -4.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1853,12 +2441,12 @@
       "numero_filiais_ativas": 0,
       "capital_social": "110000,00"
     },
-    "delta_maio_junho": -7
+    "delta_maio_junho": -6
   },
   {
     "mes": "2026-06",
     "cnpj_basico": "20010013",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1869,19 +2457,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -1889,16 +2477,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1915,7 +2523,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010014",
-    "score_geral": 87,
+    "score_geral": 83,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1926,19 +2534,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 94,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 18.8
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 50,
@@ -1946,12 +2554,27 @@
         "contribuicao": 12.5
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
+      {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Participacao societaria estrangeira exige diligencia adicional",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
       {
         "eixo": "juridico",
         "motivo": "Presenca em CNEP",
@@ -1961,6 +2584,11 @@
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -1977,7 +2605,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010015",
-    "score_geral": 98,
+    "score_geral": 95,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -1988,19 +2616,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -2008,16 +2636,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2034,7 +2682,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010016",
-    "score_geral": 90,
+    "score_geral": 89,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -2065,9 +2713,9 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 77,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 7.7
       }
     },
     "penalidades": [
@@ -2090,6 +2738,16 @@
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2101,12 +2759,12 @@
       "numero_filiais_ativas": 0,
       "capital_social": "65000,00"
     },
-    "delta_maio_junho": -6
+    "delta_maio_junho": -5
   },
   {
     "mes": "2026-06",
     "cnpj_basico": "20010017",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -2117,19 +2775,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -2137,16 +2795,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2163,7 +2841,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010018",
-    "score_geral": 99,
+    "score_geral": 96,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -2174,19 +2852,19 @@
     },
     "eixos": {
       "situacao_cadastral": {
-        "score": 100,
+        "score": 96,
         "peso": 0.3,
-        "contribuicao": 30.0
+        "contribuicao": 28.8
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -2194,16 +2872,36 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 88,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.8
       }
     },
     "penalidades": [
       {
+        "eixo": "situacao_cadastral",
+        "motivo": "Atualizacao cadastral sem evento recente",
+        "impacto": -1.2
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2220,7 +2918,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010019",
-    "score_geral": 93,
+    "score_geral": 92,
     "faixa_risco": "baixo",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -2241,9 +2939,9 @@
         "contribuicao": 17.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 100,
@@ -2251,9 +2949,9 @@
         "contribuicao": 25.0
       },
       "capacidade_operacional": {
-        "score": 85,
+        "score": 81,
         "peso": 0.1,
-        "contribuicao": 8.5
+        "contribuicao": 8.1
       }
     },
     "penalidades": [
@@ -2268,9 +2966,19 @@
         "impacto": -3.0
       },
       {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
+      },
+      {
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 100 mil",
         "impacto": -1.5
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2287,7 +2995,7 @@
   {
     "mes": "2026-06",
     "cnpj_basico": "20010020",
-    "score_geral": 69,
+    "score_geral": 67,
     "faixa_risco": "medio",
     "pesos": {
       "situacao_cadastral": 0.3,
@@ -2303,14 +3011,14 @@
         "contribuicao": 9.0
       },
       "quadro_societario": {
-        "score": 100,
+        "score": 95,
         "peso": 0.2,
-        "contribuicao": 20.0
+        "contribuicao": 19.0
       },
       "fiscal": {
-        "score": 100,
+        "score": 96,
         "peso": 0.15,
-        "contribuicao": 15.0
+        "contribuicao": 14.4
       },
       "juridico": {
         "score": 65,
@@ -2318,9 +3026,9 @@
         "contribuicao": 16.2
       },
       "capacidade_operacional": {
-        "score": 92,
+        "score": 84,
         "peso": 0.1,
-        "contribuicao": 9.2
+        "contribuicao": 8.4
       }
     },
     "penalidades": [
@@ -2328,6 +3036,16 @@
         "eixo": "situacao_cadastral",
         "motivo": "Situacao cadastral Inapta",
         "impacto": -21.0
+      },
+      {
+        "eixo": "quadro_societario",
+        "motivo": "Quadro societario concentrado em 2 socios",
+        "impacto": -1.0
+      },
+      {
+        "eixo": "fiscal",
+        "motivo": "Regime Simples requer conferencia fiscal periodica",
+        "impacto": -0.6
       },
       {
         "eixo": "juridico",
@@ -2338,6 +3056,16 @@
         "eixo": "capacidade_operacional",
         "motivo": "Capital social abaixo de R$ 300 mil",
         "impacto": -0.8
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Operacao sem filial ativa no snapshot",
+        "impacto": -0.4
+      },
+      {
+        "eixo": "capacidade_operacional",
+        "motivo": "Capital social abaixo de R$ 1 mi para atividade operacional intensiva",
+        "impacto": -0.4
       }
     ],
     "contexto": {
@@ -2349,6 +3077,6 @@
       "numero_filiais_ativas": 0,
       "capital_social": "210000,00"
     },
-    "delta_maio_junho": -21
+    "delta_maio_junho": -20
   }
 ]

@@ -94,6 +94,8 @@ def axis_situacao(
             f"Situacao cadastral {SITUACOES.get(situacao, situacao)}",
             status_penalties[situacao],
         )
+    elif years_between(estabelecimento["data_situacao_cadastral"], ref_date) > 4:
+        score += penalty(penalties, eixo, "Atualizacao cadastral sem evento recente", -4)
 
     idade = years_between(estabelecimento["data_inicio_atividade"], ref_date)
     if idade < 1:
@@ -120,6 +122,11 @@ def axis_societario(
         score += penalty(penalties, eixo, "Sem socios no snapshot", -60)
     elif count == 1:
         score += penalty(penalties, eixo, "Quadro societario com apenas 1 socio", -15)
+    elif count == 2:
+        score += penalty(penalties, eixo, "Quadro societario concentrado em 2 socios", -5)
+
+    if any(row["identificador_socio"] == "3" for row in socios):
+        score += penalty(penalties, eixo, "Participacao societaria estrangeira exige diligencia adicional", -6)
 
     entradas = [years_between(row["data_entrada_sociedade"], ref_date) for row in socios]
     if entradas and min(entradas) < 1:
@@ -152,6 +159,11 @@ def axis_fiscal(
     opcao_simples = simples["opcao_pelo_simples"]
     if porte in {"01", "03"} and opcao_simples != "S":
         score += penalty(penalties, eixo, "ME/EPP sem opcao pelo Simples", -12)
+    elif opcao_simples == "S":
+        score += penalty(penalties, eixo, "Regime Simples requer conferencia fiscal periodica", -4)
+    else:
+        score += penalty(penalties, eixo, "Regime normal demanda documentacao fiscal ampliada", -3)
+
     if simples["opcao_pelo_mei"] == "S" and porte != "01":
         score += penalty(penalties, eixo, "MEI informado em porte diferente de ME", -10)
 
@@ -204,7 +216,14 @@ def axis_capacidade(
         if row["cnpj_ordem"] != "0001" and row["situacao_cadastral"] == "02"
     ]
     if empresa["porte_empresa"] == "05" and not active_filiais:
-        score += penalty(penalties, eixo, "Empresa de porte Demais sem filial ativa no mock", -7)
+        score += penalty(penalties, eixo, "Empresa de porte Demais sem filial ativa no snapshot", -7)
+    elif not active_filiais:
+        score += penalty(penalties, eixo, "Operacao sem filial ativa no snapshot", -4)
+
+    matriz = next(row for row in estabelecimentos if row["identificador_matriz_filial"] == "1")
+    cnaes_operacionais = {"4930201", "4930202", "8011101", "8020001", "8111700", "8121400", "8129000"}
+    if matriz["cnae_fiscal_principal"] in cnaes_operacionais and capital < Decimal("1000000"):
+        score += penalty(penalties, eixo, "Capital social abaixo de R$ 1 mi para atividade operacional intensiva", -4)
 
     return clamp_score(score)
 

@@ -4,5 +4,6 @@ frontend/vite-dev.*.log
 frontend/*.tsbuildinfo
 frontend/vite.config.js
 frontend/vite.config.d.ts
+.env
 __pycache__/
 .pytest_cache/

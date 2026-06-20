@@ -280,7 +280,7 @@ function situacaoBadgeClass(situacao: string) {
 }
 
 function originText(origin: Origem) {
-  return origin === "PUBLICO" ? "PÚBLICO" : "MOCK";
+  return origin === "PUBLICO" ? "PÚBLICO" : "PLATAFORMA";
 }
 
 function OriginBadge({ origin }: { origin: Origem }) {
@@ -300,7 +300,7 @@ function OriginBadge({ origin }: { origin: Origem }) {
         </Badge>
       </TooltipTrigger>
       <TooltipContent>
-        {origin === "PUBLICO" ? "Espelho mockado do schema da Receita Federal" : "Sinal mockado da plataforma"}
+        {origin === "PUBLICO" ? "Dado cadastral no padrão da Receita Federal" : "Sinal interno da plataforma"}
       </TooltipContent>
     </Tooltip>
   );
@@ -397,19 +397,12 @@ function App() {
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 md:px-8">
           <header className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="space-y-2">
-              <div className="flex flex-wrap items-center gap-2">
-                <Badge variant="outline" className="border-slate-200 bg-white text-slate-700">
-                  Junho/2026
-                </Badge>
-                <OriginBadge origin="PUBLICO" />
-                <OriginBadge origin="MOCK" />
-              </div>
               <div>
                 <h1 className="text-2xl font-semibold tracking-normal text-slate-950 md:text-3xl">
                   Score de conformidade de fornecedores
                 </h1>
                 <p className="mt-1 max-w-3xl text-sm text-muted-foreground">
-                  Base demonstrativa com snapshots RF mockados, sinais de plataforma e score auditável por eixo.
+                  Snapshots cadastrais, sinais de plataforma e score auditável por eixo.
                 </p>
               </div>
             </div>
@@ -688,33 +681,33 @@ function ContractorsView({
         </CardContent>
       </Card>
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid min-w-0 gap-4 xl:grid-cols-2">
         {contratantes.map((contratante) => {
           const current = contratante.fornecedores_contratados
             .map((cnpj) => fornecedoresByCnpj.get(cnpj))
             .filter((item): item is Fornecedor => Boolean(item));
           const alternatives = alternativesFor(contratante);
           return (
-            <Card key={contratante.cnpj_basico}>
+            <Card key={contratante.cnpj_basico} className="min-w-0 overflow-hidden">
               <CardHeader>
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <CardTitle>{contratante.razao_social}</CardTitle>
+                <div className="flex min-w-0 flex-wrap items-center justify-between gap-3">
+                  <CardTitle className="min-w-0 max-w-full truncate">{contratante.razao_social}</CardTitle>
                   <Badge variant="secondary">{contratante.setor}</Badge>
                 </div>
               </CardHeader>
-              <CardContent className="space-y-5">
-                <div>
+              <CardContent className="min-w-0 space-y-5">
+                <div className="min-w-0">
                   <div className="mb-2 text-xs font-medium uppercase text-muted-foreground">Fornecedor atual</div>
-                  <div className="grid gap-2">
+                  <div className="grid min-w-0 gap-2">
                     {current.map((fornecedor) => (
                       <FornecedorMiniRow key={fornecedor.empresa.cnpj_basico} fornecedor={fornecedor} cnaes={cnaes} onOpen={onOpenFornecedor} />
                     ))}
                   </div>
                 </div>
                 <Separator />
-                <div>
+                <div className="min-w-0">
                   <div className="mb-2 text-xs font-medium uppercase text-muted-foreground">Alternativas</div>
-                  <div className="grid gap-2">
+                  <div className="grid min-w-0 gap-2">
                     {alternatives.map((fornecedor) => (
                       <FornecedorMiniRow key={fornecedor.empresa.cnpj_basico} fornecedor={fornecedor} cnaes={cnaes} onOpen={onOpenFornecedor} />
                     ))}
@@ -739,8 +732,8 @@ function FornecedorMiniRow({
   onOpen: (fornecedor: Fornecedor) => void;
 }) {
   return (
-    <div className="flex items-center justify-between gap-3 rounded-md border bg-white px-3 py-2">
-      <div className="min-w-0">
+    <div className="flex w-full min-w-0 items-center justify-between gap-3 overflow-hidden rounded-md border bg-white px-3 py-2">
+      <div className="min-w-0 flex-1">
         <div className="truncate text-sm font-medium">{fornecedor.empresa.razao_social}</div>
         <div className="truncate text-xs text-muted-foreground">{cnaes.get(fornecedor.estabelecimento.cnae_fiscal_principal)}</div>
       </div>
